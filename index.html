@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bata Reviews & Customer Care</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-bar">
+            <div class="logo">BATA</div>
+            <nav>
+                <a href="#reviews">Reviews</a>
+                <a href="#care">Customer Care</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Your Feedback Matters</h1>
+            <p>Read what our customers say and get support — all in one place.</p>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews" class="container">
+        <h2>Customer Reviews</h2>
+        <div class="reviews-grid">
+
+            <div class="review-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Incredibly comfortable shoes. I've been buying Bata for years and the quality never disappoints."</p>
+                <span class="author">— Amina K.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                <p>"Great value for money. The leather loafers lasted me two full years of daily wear."</p>
+                <span class="author">— Raj P.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Bought school shoes for my kids — perfect fit and very durable. Highly recommend!"</p>
+                <span class="author">— Sarah M.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
+                <p>"Stylish sandals at an affordable price. Customer service was also very helpful."</p>
+                <span class="author">— David L.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"The new sneaker line is fantastic. Lightweight, breathable, and looks great."</p>
+                <span class="author">— Priya S.</span>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div>
+                <p>"Decent quality but sizing ran a bit small. Exchange process was smooth though."</p>
+                <span class="author">— John T.</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Customer Care -->
+    <section id="care" class="care-section">
+        <div class="container">
+            <h2>Customer Care</h2>
+            <p class="care-intro">We're here to help. Reach out through any channel below or chat with our AI assistant.</p>
+            <div class="care-grid">
+                <div class="care-card">
+                    <div class="care-icon">&#9993;</div>
+                    <h3>Email</h3>
+                    <p>support@bata.com</p>
+                </div>
+                <div class="care-card">
+                    <div class="care-icon">&#9742;</div>
+                    <h3>Phone</h3>
+                    <p>1-800-BATA (2282)</p>
+                </div>
+                <div class="care-card">
+                    <div class="care-icon">&#128172;</div>
+                    <h3>Live Chat</h3>
+                    <p>Click the chat bubble in the bottom-right corner</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+            <details>
+                <summary>What is Bata's return policy?</summary>
+                <p>You can return unworn items within 30 days of purchase with the original receipt for a full refund or exchange.</p>
+            </details>
+            <details>
+                <summary>How do I track my order?</summary>
+                <p>Log in to your Bata account and visit "My Orders" to see real-time tracking information.</p>
+            </details>
+            <details>
+                <summary>Do you offer international shipping?</summary>
+                <p>Yes, Bata ships to over 50 countries. Shipping costs and delivery times vary by region.</p>
+            </details>
+            <details>
+                <summary>How can I find my correct shoe size?</summary>
+                <p>Use the size guide available on every product page, or visit a Bata store for a professional fitting.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bata. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Chat Bubble -->
+    <div id="chat-window" class="chat-window hidden">
+        <div class="chat-header">
+            <span>Bata Support</span>
+            <button id="chat-close">&times;</button>
+        </div>
+        <iframe
+            src="https://cdn.botpress.cloud/webchat/v3.6/shareable.html?configUrl=https://files.bpcontent.cloud/2026/02/15/18/20260215180759-EBW2IY79.json"
+            title="Bata Customer Care Chat"
+            class="chat-frame"
+        ></iframe>
+    </div>
+    <button id="chat-bubble" class="chat-bubble" aria-label="Open chat">
+        &#128172;
+    </button>
+
+    <script>
+        const bubble = document.getElementById('chat-bubble');
+        const chatWindow = document.getElementById('chat-window');
+        const chatClose = document.getElementById('chat-close');
+
+        bubble.addEventListener('click', () => {
+            chatWindow.classList.toggle('hidden');
+        });
+        chatClose.addEventListener('click', () => {
+            chatWindow.classList.add('hidden');
+        });
+    </script>
+
+</body>
+</html>
